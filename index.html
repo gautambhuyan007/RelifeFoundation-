@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ReLife Foundation - Compassionate Rehabilitation Center</title>
+
+    <!-- Load Tailwind CSS -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Load Inter Font -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+
+    <style>
+
+        body {
+
+            font-family: 'Inter', sans-serif;
+
+            background-color: #f7f9fc; /* Very light blue-gray background */
+
+        }
+
+        /* Custom calming blue-green gradient for CTAs */
+
+        .cta-gradient {
+
+            background-image: linear-gradient(to right, #0ea5e9, #10b981);
+
+            transition: transform 0.2s, box-shadow 0.2s;
+
+        }
+
+        .cta-gradient:hover {
+
+            transform: translateY(-2px);
+
+            box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3), 0 4px 6px -2px rgba(16, 185, 129, 0.2);
+
+        }
+
+        /* Style for the fixed header */
+
+        .header-fixed {
+
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+
+        }
+
+    </style>
+
+</head>
+
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+
+    <header class="header-fixed sticky top-0 z-50 bg-white/95 backdrop-blur-sm">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+
+            <!-- Logo/Center Name -->
+
+            <a href="#" class="text-3xl font-extrabold text-sky-700 tracking-tight">
+
+                ReLife Foundation
+
+            </a>
+
+            <!-- 24/7 Helpline (ALWAYS Visible) -->
+
+            <div class="hidden lg:flex items-center space-x-4">
+
+                <span class="text-sm font-medium text-gray-500">24/7 Confidential Helpline</span>
+
+                <a href="tel:9394626653" class="text-lg font-bold text-emerald-600 hover:text-emerald-800 transition duration-150">
+
+                    <span class="inline-block align-middle mr-1">&#9742;</span> (939) 462-6653
+
+                </a>
+
+            </div>
+
+            <!-- Mobile Menu Button -->
+
+            <button id="mobile-menu-button" class="lg:hidden p-2 text-sky-700 hover:text-sky-900 focus:outline-none" aria-label="Toggle navigation">
+
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+
+            </button>
+
+        </div>
+
+        <!-- Desktop Navigation -->
+
+        <nav class="hidden lg:block border-t border-gray-100">
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="flex space-x-8 h-14 items-center">
+
+                    <a href="#programs" class="text-gray-600 hover:text-sky-700 font-medium transition duration-150">Our Programs</a>
+
+                    <a href="#facility" class="text-gray-600 hover:text-sky-700 font-medium transition duration-150">Facility & Care</a>
+
+                    <a href="#admissions" class="text-gray-600 hover:text-sky-700 font-medium transition duration-150">Admissions</a>
+
+                    <a href="#about" class="text-gray-600 hover:text-sky-700 font-medium transition duration-150">About Us</a>
+
+                    <a href="#contact" class="text-gray-600 hover:text-sky-700 font-medium transition duration-150">Contact</a>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+
+        <nav id="mobile-menu" class="hidden lg:hidden absolute top-full w-full bg-white shadow-lg border-t border-gray-200">
+
+            <div class="px-2 pt-2 pb-3 space-y-1">
+
+                <a href="#programs" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-sky-50">Our Programs</a>
+
+                <a href="#facility" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-sky-50">Facility & Care</a>
+
+                <a href="#admissions" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-sky-50">Admissions</a>
+
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-sky-50">About Us</a>
+
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-sky-50">Contact</a>
+
+            </div>
+
+             <!-- Mobile Helpline CTA -->
+
+             <div class="p-4 bg-sky-50">
+
+                <p class="text-sm font-medium text-gray-600 mb-2">24/7 Confidential Helpline</p>
+
+                <a href="tel:9394626653" class="block text-center w-full py-3 rounded-xl bg-emerald-600 text-white text-lg font-bold hover:bg-emerald-700 transition duration-150">
+
+                     CALL: (939) 462-6653
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="relative bg-sky-700 text-white pt-16 pb-24 md:pt-24 md:pb-32 overflow-hidden">
+
+        <!-- Background image placeholder (using a generic color block for safety) -->
+
+        <div class="absolute inset-0 bg-cover bg-center opacity-30" style="background-image: url('https://placehold.co/1920x800/0ea5e9/ffffff?text=Calm+Nature+Setting');"></div>
+
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+            <h1 class="text-4xl sm:text-6xl font-extrabold leading-tight mb-6">
+
+                Hope Starts Here. <br class="hidden sm:inline"> Find Your Path to Lasting Recovery.
+
+            </h1>
+
+            <p class="text-xl sm:text-2xl font-light mb-10 max-w-3xl mx-auto">
+
+                ReLife Foundation provides confidential, compassionate care for addiction and mental health, grounded in evidence-based therapy and individualized treatment plans.
+
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-6">
+
+                <!-- Primary CTA -->
+
+                <a href="#admissions" class="cta-gradient text-white font-bold py-4 px-10 rounded-xl text-lg shadow-xl uppercase tracking-wider">
+
+                    Start Healing Today
+
+                </a>
+
+                <!-- Secondary CTA -->
+
+                <a href="#admissions" class="bg-white text-sky-700 font-bold py-4 px-10 rounded-xl text-lg hover:bg-gray-100 shadow-xl transition duration-150 uppercase tracking-wider">
+
+                    Verify Your Insurance
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Trust & Accreditation Section -->
+
+    <section class="py-12 bg-white">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+            <h2 class="text-xl font-semibold text-gray-500 mb-8 uppercase tracking-widest">Accredited and Trusted Care</h2>
+
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+
+                <!-- Placeholder Logos -->
+
+                <div class="text-gray-400 text-3xl font-light">JCAHO <span class="text-sm block">Accredited</span></div>
+
+                <div class="text-gray-400 text-3xl font-light">SAMHSA <span class="text-sm block">Certified</span></div>
+
+                <div class="text-gray-400 text-3xl font-light">CARF <span class="text-sm block">Approved</span></div>
+
+                <div class="text-gray-400 text-3xl font-light">NAATP <span class="text-sm block">Member</span></div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Program Overview Section -->
+
+    <section id="programs" class="py-20 md:py-28 bg-sky-50">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center mb-16">
+
+                <h2 class="text-4xl font-extrabold text-sky-900 mb-4">Comprehensive Care, Individualized Plans</h2>
+
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We offer a full continuum of care to support you at every stage of the healing process, ensuring a smooth and sustainable transition to recovery.</p>
+
+            </div>
+
+            <!-- Program Cards Grid -->
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Card 1: Detoxification -->
+
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-sky-600 hover:shadow-2xl transition duration-300">
+
+                    <svg class="w-12 h-12 text-sky-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.275a1.123 1.123 0 011.97 1.488L18 10l-1.954-2.605m1.523-.761l2.493-1.662a1.123 1.123 0 00-1.258-1.875L17.7 7.7M16 11V6a2 2 0 00-2-2h-4a2 2 0 00-2 2v5"></path></svg>
+
+                    <h3 class="text-2xl font-bold text-sky-900 mb-3">Medical Detoxification</h3>
+
+                    <p class="text-gray-600 mb-5">Safe, medically supervised withdrawal management in a comfortable, clinical environment. Your safety is our priority.</p>
+
+                    <a href="#" class="text-sky-600 font-semibold hover:text-sky-800 transition duration-150 flex items-center">
+
+                        Learn More
+
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+
+                    </a>
+
+                </div>
+
+                <!-- Card 2: Residential Treatment -->
+
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-emerald-600 hover:shadow-2xl transition duration-300">
+
+                    <svg class="w-12 h-12 text-emerald-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+
+                    <h3 class="text-2xl font-bold text-sky-900 mb-3">Inpatient Residential Stay</h3>
+
+                    <p class="text-gray-600 mb-5">A structured, distraction-free environment for intensive therapy, group counseling, and holistic wellness.</p>
+
+                    <a href="#" class="text-emerald-600 font-semibold hover:text-emerald-800 transition duration-150 flex items-center">
+
+                        View Details
+
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+
+                    </a>
+
+                </div>
+
+                <!-- Card 3: Outpatient/Aftercare -->
+
+                <div class="bg-white p-8 rounded-xl shadow-lg border-t-4 border-yellow-600 hover:shadow-2xl transition duration-300">
+
+                    <svg class="w-12 h-12 text-yellow-600 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5m-5 0a2 2 0 100-4m0 4a2 2 0 110-4m-9-2h10m0 0l-3-3m3 3l-3 3M6 14h2a2 2 0 002-2V7a2 2 0 00-2-2H6a2 2 0 00-2 2v5a2 2 0 002 2z"></path></svg>
+
+                    <h3 class="text-2xl font-bold text-sky-900 mb-3">Outpatient & Aftercare</h3>
+
+                    <p class="text-gray-600 mb-5">Flexible programs (IOP/PHP) and robust alumni support to maintain recovery and reintegrate successfully into life.</p>
+
+                    <a href="#" class="text-yellow-600 font-semibold hover:text-yellow-800 transition duration-150 flex items-center">
+
+                        See Options
+
+                        <svg class="w-4 h-4 ml-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Confidentiality & Admissions Section -->
+
+    <section id="admissions" class="py-20 md:py-28 bg-white">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="lg:flex lg:items-center lg:space-x-12">
+
+                <!-- Admissions Steps -->
+
+                <div class="lg:w-1/2 mb-12 lg:mb-0">
+
+                    <h2 class="text-4xl font-extrabold text-sky-900 mb-6">Your First Steps to ReLife Foundation</h2>
+
+                    <p class="text-lg text-gray-600 mb-8">The admissions process is simple, confidential, and designed to minimize stress during a difficult time.</p>
+
+                    <div class="space-y-6">
+
+                        <div class="flex items-start">
+
+                            <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-emerald-100 text-emerald-600 font-bold mr-4">1</div>
+
+                            <div>
+
+                                <h3 class="text-xl font-semibold text-sky-900">Initial Confidential Call</h3>
+
+                                <p class="text-gray-600">Speak with our compassionate intake coordinators 24/7. No pressure, just clarity and information.</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex items-start">
+
+                            <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-emerald-100 text-emerald-600 font-bold mr-4">2</div>
+
+                            <div>
+
+                                <h3 class="text-xl font-semibold text-sky-900">Insurance Verification</h3>
+
+                                <p class="text-gray-600">We verify your benefits quickly and privately to maximize your coverage and outline costs.</p>
+
+                            </div>
+
+                        </div>
+
+                        <div class="flex items-start">
+
+                            <div class="flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-full bg-emerald-100 text-emerald-600 font-bold mr-4">3</div>
+
+                            <div>
+
+                                <h3 class="text-xl font-semibold text-sky-900">Personalized Assessment</h3>
+
+                                <p class="text-gray-600">A clinical team member performs a clinical review to create your unique treatment plan.</p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Contact Form / Urgent CTA Card -->
+
+                <div class="lg:w-1/2 bg-sky-100 p-8 rounded-xl shadow-2xl">
+
+                    <h3 class="text-3xl font-extrabold text-sky-900 mb-4">Ready to Start? We're Here Now.</h3>
+
+                    <p class="text-lg text-gray-700 mb-6">Confidentiality is our promise. Fill out the form or call our line for immediate assistance.</p>
+
+                    <!-- Urgent Phone CTA -->
+
+                    <div class="mb-6 text-center">
+
+                        <p class="text-xl font-medium text-sky-700 mb-2">For Immediate Help:</p>
+
+                        <a href="tel:9394626653" class="block w-full cta-gradient text-white py-4 rounded-xl text-2xl font-bold uppercase tracking-widest transition duration-150">
+
+                            CALL (939) 462-6653
+
+                        </a>
+
+                    </div>
+
+                    <!-- Simplified Contact Form -->
+
+                    <form onsubmit="event.preventDefault(); showMessage('Your confidential message has been sent successfully. We will call you shortly!', 'success');">
+
+                        <div class="space-y-4">
+
+                            <div>
+
+                                <label for="name" class="block text-sm font-medium text-gray-700">Your Name</label>
+
+                                <input type="text" id="name" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:ring-sky-500 focus:border-sky-500">
+
+                            </div>
+
+                            <div>
+
+                                <label for="phone" class="block text-sm font-medium text-gray-700">Phone Number (Required for Call)</label>
+
+                                <input type="tel" id="phone" required class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:ring-sky-500 focus:border-sky-500">
+
+                            </div>
+
+                            <div>
+
+                                <label for="message" class="block text-sm font-medium text-gray-700">Message (Optional)</label>
+
+                                <textarea id="message" rows="3" class="mt-1 block w-full rounded-md border-gray-300 shadow-sm p-3 focus:ring-sky-500 focus:border-sky-500"></textarea>
+
+                            </div>
+
+                            <button type="submit" class="w-full bg-sky-700 text-white py-3 rounded-xl font-semibold hover:bg-sky-800 transition duration-150">
+
+                                Request Confidential Call
+
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Facility Snapshot Section -->
+
+    <section id="facility" class="py-20 md:py-28 bg-gray-50">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+            <h2 class="text-4xl font-extrabold text-sky-900 mb-4">A Place Designed for Healing</h2>
+
+            <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-12">The environment of care matters. Our facility offers serenity, comfort, and state-of-the-art amenities.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Gallery Item 1 -->
+
+                <div class="rounded-xl shadow-lg overflow-hidden">
+
+                    <img src="https://placehold.co/600x400/10b981/ffffff?text=Comfortable+Common+Area" alt="Spacious Common Area" class="w-full h-48 object-cover">
+
+                    <p class="p-4 text-left font-medium text-sky-800 bg-white">Serene Common Area</p>
+
+                </div>
+
+                <!-- Gallery Item 2 -->
+
+                <div class="rounded-xl shadow-lg overflow-hidden">
+
+                    <img src="https://placehold.co/600x400/0ea5e9/ffffff?text=Private+Bedroom" alt="Private Bedroom" class="w-full h-48 object-cover">
+
+                    <p class="p-4 text-left font-medium text-sky-800 bg-white">Private & Peaceful Suites</p>
+
+                </div>
+
+                <!-- Gallery Item 3 -->
+
+                <div class="rounded-xl shadow-lg overflow-hidden">
+
+                    <img src="https://placehold.co/600x400/60a5fa/ffffff?text=Outdoor+Nature+Trails" alt="Outdoor Nature Trails" class="w-full h-48 object-cover">
+
+                    <p class="p-4 text-left font-medium text-sky-800 bg-white">Therapeutic Outdoor Space</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer & Contact -->
+
+    <footer id="contact" class="bg-gray-800 text-gray-300 py-16">
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+
+                <!-- Col 1: Logo & Mission -->
+
+                <div>
+
+                    <h3 class="text-2xl font-extrabold text-white mb-4">ReLife Foundation</h3>
+
+                    <p class="text-sm">Dedicated to providing a path to lasting recovery through dignity, respect, and clinical excellence.</p>
+
+                    <div class="mt-4">
+
+                        <a href="mailto:info@sanctuaryrehab.com" class="text-sky-400 hover:text-sky-300 text-sm">info@relifefoundation.com</a>
+
+                    </div>
+
+                </div>
+
+                <!-- Col 2: Quick Links -->
+
+                <div>
+
+                    <h4 class="text-lg font-semibold text-white mb-4">Navigation</h4>
+
+                    <ul class="space-y-2 text-sm">
+
+                        <li><a href="#programs" class="hover:text-white transition duration-150">Our Programs</a></li>
+
+                        <li><a href="#facility" class="hover:text-white transition duration-150">Our Facility</a></li>
+
+                        <li><a href="#admissions" class="hover:text-white transition duration-150">Admissions Process</a></li>
+
+                        <li><a href="#about" class="hover:text-white transition duration-150">Clinical Team</a></li>
+
+                    </ul>
+
+                </div>
+
+                <!-- Col 3: Contact & Location -->
+
+                <div>
+
+                    <h4 class="text-lg font-semibold text-white mb-4">Get In Touch</h4>
+
+                    <address class="space-y-2 text-sm not-italic">
+
+                        <p>123 Serenity Way, Palm Springs, CA 92262</p>
+
+                        <p>Admissions: <a href="tel:9394626653" class="text-emerald-400 font-bold hover:text-emerald-300">(939) 462-6653</a></p>
+
+                        <p>Fax: (555) 555-9090</p>
+
+                    </address>
+
+                </div>
+
+                <!-- Col 4: Urgent Helpline CTA -->
+
+                <div class="md:col-span-1 bg-sky-700 p-6 rounded-xl shadow-xl">
+
+                    <p class="text-sm font-light text-sky-200 mb-2">Need Help Now?</p>
+
+                    <a href="tel:9394626653" class="text-2xl font-extrabold text-emerald-400 leading-tight block">
+
+                        CALL OUR 24/7 LINE
+
+                    </a>
+
+                    <p class="text-xs mt-2 text-sky-200">Calls are 100% confidential and risk-free.</p>
+
+                </div>
+
+            </div>
+
+            <!-- Copyright and Legal -->
+
+            <div class="mt-16 border-t border-gray-700 pt-8 text-center text-xs text-gray-500">
+
+                <p>&copy; 2024 ReLife Foundation Rehabilitation Center. All rights reserved. | <a href="#" class="hover:text-gray-300">Privacy Policy</a> | <a href="#" class="hover:text-gray-300">Terms of Service</a></p>
+
+                <p class="mt-2">Disclaimer: Services may vary based on individual needs and insurance verification. Please call for details.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- Custom Modal/Message Box (Replaces alert()) -->
+
+    <div id="message-modal" class="hidden fixed inset-0 bg-gray-900 bg-opacity-75 flex items-center justify-center z-[100]">
+
+        <div class="bg-white p-6 rounded-xl shadow-2xl w-full max-w-sm transform transition-all duration-300 scale-100">
+
+            <h3 id="modal-title" class="text-2xl font-bold mb-4 text-sky-700">Success!</h3>
+
+            <p id="modal-content" class="text-gray-700 mb-6">Your message has been sent.</p>
+
+            <button onclick="document.getElementById('message-modal').classList.add('hidden')" class="w-full bg-emerald-600 text-white py-2 rounded-xl hover:bg-emerald-700 transition duration-150">Close</button>
+
+        </div>
+
+    </div>
+
+    <script>
+
+        // Message Modal function to replace alert()
+
+        function showMessage(message, type) {
+
+            const modal = document.getElementById('message-modal');
+
+            const title = document.getElementById('modal-title');
+
+            const content = document.getElementById('modal-content');
+
+            title.textContent = type === 'success' ? 'Message Sent' : 'Notice';
+
+            title.className = type === 'success' ? 'text-2xl font-bold mb-4 text-emerald-600' : 'text-2xl font-bold mb-4 text-red-600';
+
+            content.textContent = message;
+
+            modal.classList.remove('hidden');
+
+        }
+
+        // Mobile Menu Toggle Logic
+
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+
+            const menu = document.getElementById('mobile-menu');
+
+            menu.classList.toggle('hidden');
+
+        });
+
+        // Close mobile menu when a link is clicked
+
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+
+            link.addEventListener('click', () => {
+
+                document.getElementById('mobile-menu').classList.add('hidden');
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
